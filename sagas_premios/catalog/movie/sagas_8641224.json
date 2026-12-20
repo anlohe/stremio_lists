@@ -215,7 +215,7 @@
       "type": "movie",
       "name": "Spider-Man 2",
       "poster": "http://127.0.0.1:8888/t/p/w500/tGYrkVuskQKyRZ9WRS6wPTPBJpm.jpg",
-      "description": "Han pasado dos años desde que el tranquilo Peter Parker dejó a Mary Jane Watson, su gran amor, y decidió seguir asumiendo sus responsabilidades como Spider-Man. Peter debe afrontar nuevos desafíos mientras lucha contra el don y la maldición de sus poderes equilibrando sus dos identidades: el escurridizo superhéroe Spider-Man y el estudiante universitario. Las relaciones con las personas que más aprecia están ahora en peligro de ser descubiertas con la aparición del poderoso villano de múltiples tentáculos Doctor Octopus."
+      "description": "Peter Parker intenta compaginar su vida personal con sus responsabilidades como Spider-Man, pero cada vez le resulta más complicado. Sus problemas económicos, los conflictos con su mejor amigo Harry y el amor imposible que siente por Mary Jane lo llevan a cuestionarse si puede seguir siendo un superhéroe. Mientras tanto, el brillante científico Otto Octavius sufre un accidente durante un experimento que provoca que sus brazos mecánicos cobren vida propia y terminen controlando su mente, convirtiéndolo en el peligroso Doctor Octopus. Cuando sus acciones amenazan a las personas que más quiere, Peter deberá recuperar la confianza en sí mismo y asumir una vez más la responsabilidad de proteger a los inocentes."
     },
     {
       "id": "tmdb:36648",
@@ -263,8 +263,8 @@
       "id": "tmdb:559",
       "type": "movie",
       "name": "Spider-Man 3",
-      "poster": "http://127.0.0.1:8888/t/p/w500/lkuQzlShE2uzJcsZYU4zBI4VQZP.jpg",
-      "description": "Parece que Parker ha conseguido por fin el equilibrio entre su devoción por Mary Jane y sus deberes como superhéroe. Pero, de repente, su traje se vuelve negro y adquiere nuevos poderes; también él se transforma, mostrando el lado más oscuro y vengativo de su personalidad. Bajo la influencia del nuevo traje, Peter se convierte en un ser egoísta que sólo se preocupa por sí mismo. Tiene, pues, que afrontar un dilema: disfrutar de sus nuevos poderes o seguir siendo un héroe compasivo. Mientras tanto, sobre él se cierne la amenaza de dos temibles enemigos: Venom y el Hombre de Arena."
+      "poster": "http://127.0.0.1:8888/t/p/w500/589rUff9Ai272uMudb9Dn7k88Oa.jpg",
+      "description": "Peter Parker parece haber encontrado el equilibrio entre su vida personal y sus responsabilidades como Spider-Man, disfrutando por fin de su relación con Mary Jane. Sin embargo, todo cambia cuando un misterioso simbionte se adhiere a su traje, otorgándole nuevos poderes y despertando su lado más oscuro, lleno de ira y arrogancia. Mientras lucha por controlar su nueva personalidad y proteger a quienes quiere, deberá enfrentarse a dos peligrosos enemigos: el Hombre de Arena y Venom, unidos por su deseo de venganza. Peter tendrá que superar sus propios demonios y decidir entre dejarse llevar por el poder o recuperar los valores que siempre lo han convertido en un héroe."
     },
     {
       "id": "tmdb:1979",
@@ -361,8 +361,8 @@
       "id": "tmdb:1930",
       "type": "movie",
       "name": "The Amazing Spider-Man",
-      "poster": "http://127.0.0.1:8888/t/p/w500/swjygVNvJ84ztpgfFX9gRr2MPBZ.jpg",
-      "description": "Como la mayoría de los adolescentes de su edad, Peter está intentando descubrir quién es y cómo ha llegado a ser lo que es. En su viaje para atar los cabos de su pasado descubre un secreto que guardaba su padre, un secreto que finalmente dará forma a su destino como Spiderman."
+      "poster": "http://127.0.0.1:8888/t/p/w500/4cw1Vpp68ec518BHiS6gfa3yDoU.jpg",
+      "description": "Peter Parker es un adolescente que vive con sus tíos desde la desaparición de sus padres. Tímido y reservado, intenta encontrar respuestas sobre su pasado mientras afronta los problemas propios de su edad y sus sentimientos por Gwen Stacy. Todo cambia cuando, durante una visita a un laboratorio, es picado por una araña modificada genéticamente que le otorga increíbles habilidades. Poco a poco, Peter descubre sus nuevos poderes y decide utilizarlos para convertirse en Spider-Man. Mientras investiga el misterio que rodea a sus padres, se cruzará con el doctor Curt Connors, un científico cuya ambición lo llevará a transformarse en una peligrosa criatura conocida como El Lagarto. Peter deberá aprender que tener grandes poderes implica una enorme responsabilidad."
     },
     {
       "id": "tmdb:68721",
@@ -395,9 +395,9 @@
     {
       "id": "tmdb:102382",
       "type": "movie",
-      "name": "The Amazing Spider-Man 2: El poder de Electro",
-      "poster": "http://127.0.0.1:8888/t/p/w500/8W0mMrmaVdSoLz5LnX61gJOXfEb.jpg",
-      "description": "Peter Parker lleva una vida muy ocupada, compaginando su tiempo entre su papel como Spider-Man, acabando con los malos, y en el instituto con la persona a la que quiere, Gwen. Peter no ve el momento de graduarse. No ha olvidado la promesa que le hizo al padre de Gwen de protegerla, manteniéndose lejos de ella, pero es una promesa que simplemente no puede cumplir. Las cosas cambiarán para Peter cuando aparece un nuevo villano, Electro, y un viejo amigo, Harry Osborn, regresa, al tiempo que descubre nuevas pistas sobre su pasado."
+      "name": "The Amazing Spider-Man 2: El Poder de Electro",
+      "poster": "http://127.0.0.1:8888/t/p/w500/A0K1rY3FCQGO5rSH0Ken9GareSA.jpg",
+      "description": "Peter Parker intenta encontrar el equilibrio entre su vida como Spider-Man y su relación con Gwen Stacy, mientras sigue luchando por cumplir la promesa de mantenerla alejada de los peligros que le rodean. Sin embargo, la aparición de Electro, un poderoso villano capaz de controlar la electricidad, pondrá en peligro la ciudad y a todos sus habitantes. Además, el regreso de su viejo amigo Harry Osborn traerá nuevas revelaciones sobre el pasado de Peter y los secretos de su familia. Entre nuevos enemigos, difíciles decisiones y sentimientos enfrentados, Spider-Man deberá demostrar una vez más su valentía para proteger a quienes más quiere."
     },
     {
       "id": "tmdb:127585",
@@ -481,7 +481,7 @@
       "type": "movie",
       "name": "Spider-Man: Homecoming",
       "poster": "http://127.0.0.1:8888/t/p/w500/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
-      "description": "Peter Parker comienza a experimentar su recién descubierta identidad como el superhéroe Spider-Man. Después de la experiencia vivida con los Vengadores, Peter regresa a casa, donde vive con su tía. Bajo la atenta mirada de su mentor Tony Stark, Peter intenta mantener una vida normal como cualquier joven de su edad, pero interrumpe en su rutina diaria el nuevo villano Vulture y, con él, lo más importante de la vida de Peter comenzará a verse amenazado."
+      "description": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes."
     },
     {
       "id": "tmdb:284053",
@@ -563,9 +563,9 @@
     {
       "id": "tmdb:429617",
       "type": "movie",
-      "name": "Spider-Man: Lejos de casa",
-      "poster": "http://127.0.0.1:8888/t/p/w500/iKVR1ba3W1wCm9bVCcpnNvxQUWX.jpg",
-      "description": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor."
+      "name": "Spider-Man: Lejos de Casa",
+      "poster": "http://127.0.0.1:8888/t/p/w500/vcNJAiJCD1VVpyVgjwlHXUM5sIy.jpg",
+      "description": "Peter Parker decide tomarse un descanso de su vida como Spider-Man y disfrutar de unas vacaciones por Europa junto a sus amigos del instituto. Sin embargo, sus planes se ven interrumpidos cuando Nick Furia aparece para pedirle ayuda ante una misteriosa amenaza: los Elementales, unas poderosas criaturas capaces de controlar los elementos naturales que están sembrando el caos por todo el continente. Con la ayuda de Mysterio, un misterioso héroe llegado de otra dimensión, Peter deberá enfrentarse a nuevos peligros mientras intenta proteger a sus amigos. Además, tendrá que asumir la responsabilidad de ocupar el vacío dejado por Tony Stark y demostrar que está preparado para convertirse en el héroe que el mundo necesita."
     },
     {
       "id": "tmdb:340102",
@@ -606,7 +606,7 @@
       "id": "tmdb:634649",
       "type": "movie",
       "name": "Spider-Man: No Way Home",
-      "poster": "http://127.0.0.1:8888/t/p/w500/wngeV2SQk9UllOqZLaBbq16wpy5.jpg",
+      "poster": "http://127.0.0.1:8888/t/p/w500/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
       "description": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man."
     },
     {
@@ -712,7 +712,7 @@
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
       "poster": "http://127.0.0.1:8888/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "description": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado."
+      "description": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita."
     }
   ]
 }

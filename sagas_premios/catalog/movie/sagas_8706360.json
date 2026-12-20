@@ -46,8 +46,8 @@
       "id": "tmdb:920",
       "type": "movie",
       "name": "Cars",
-      "poster": "http://127.0.0.1:8888/t/p/w500/hcQFxfTrkC00hAk9Jwz38wuxNV6.jpg",
-      "description": "El aspirante a campeón de carreras Rayo McQueen parece que está a punto de conseguir el éxito, la fama y todo lo que había soñado, hasta que por error toma un desvío inesperado en la polvorienta y solitaria Ruta 66. Su actitud arrogante se desvanece cuando llega a una pequeña comunidad olvidada que le enseña las cosas importantes de la vida que había olvidado."
+      "poster": "http://127.0.0.1:8888/t/p/w500/soLYOeawNEGmOA62VhxskPDDvsL.jpg",
+      "description": "Rayo McQueen es un joven y ambicioso coche de carreras que sueña con convertirse en el campeón más famoso y respetado del mundo del automovilismo. Sin embargo, un inesperado contratiempo lo lleva hasta Radiator Springs, un pequeño pueblo perdido en el desierto donde conocerá a personajes que cambiarán su forma de ver la vida. Gracias a sus nuevos amigos, entre ellos Sally, Doc Hudson y Mate, descubrirá que la amistad, la humildad y el compañerismo son mucho más importantes que la fama y los trofeos. Una aventura llena de humor y emoción en la que Rayo McQueen aprenderá que lo verdaderamente importante no siempre es llegar primero a la meta."
     },
     {
       "id": "tmdb:2062",
@@ -81,8 +81,8 @@
       "id": "tmdb:49013",
       "type": "movie",
       "name": "Cars 2",
-      "poster": "http://127.0.0.1:8888/t/p/w500/kxfxsxJJ8e3vCRRLSfcELHtgMLh.jpg",
-      "description": "Rayo McQueen y su amigo, la grúa Mate, viajan al extranjero para participar en el primer Campeonato Mundial en el que se decidirá cuál es el coche más rápido del planeta. La primera etapa es Tokio (Japón), donde Mate tendrá que convertirse en un espía secreto al verse envuelto inesperadamente en un caso de espionaje internacional, que lo llevará a París y a Londres. También vivirán una aventura de proporciones épicas al viajar a Porto Corsa (Italia), para disputar el Campeonato. Sin embargo, los dos tendrán que renunciar a los placeres de la Riviera italiana -yates, playas y pasta al pesto- ya que Mate está muy ocupado con su labor de espía, mientras que McQueen compite contra los mejores coches del mundo."
+      "poster": "http://127.0.0.1:8888/t/p/w500/9K7BZDWgltKBLQBLj75f1FDdGd8.jpg",
+      "description": "Rayo McQueen y su inseparable amigo Mate emprenden una aventura internacional cuando el coche de carreras decide participar en el primer Grand Prix Mundial para demostrar que es el más rápido del planeta. Sin embargo, lo que debería ser una competición llena de velocidad y emoción se complica cuando Mate se ve envuelto accidentalmente en una peligrosa trama de espionaje internacional. Confundido con un agente secreto, tendrá que colaborar con los espías Finn McMissile y Holley Shiftwell para desbaratar una misteriosa conspiración. Mientras Rayo lucha por conquistar el campeonato, Mate descubrirá que la amistad y la lealtad pueden ser tan importantes como cualquier misión secreta."
     },
     {
       "id": "tmdb:62177",
@@ -124,7 +124,7 @@
       "type": "movie",
       "name": "Cars 3",
       "poster": "http://127.0.0.1:8888/t/p/w500/4tp9W3QAbQcpanBtBceZtHD10UT.jpg",
-      "description": "Sorprendido por una nueva generación de corredores ultrarrápidos, el legendario Rayo McQueen queda relegado repentinamente del deporte que tanto ama. Para retomar su carrera, va a necesitar la ayuda de una joven mecánica de carreras, Cruz Ramírez, que tiene su propio plan para ganar, además de la inspiración del fallecido Fabuloso Hudson Hornet y un par de giros inesperados. ¡Y para probar que el nº95 no está ni mucho menos acabado, el campeón tendrá que poner a prueba su valía en el gran circuito de la Copa Piston!"
+      "description": "Rayo McQueen atraviesa el momento más difícil de su carrera cuando una nueva generación de coches de carreras, mucho más jóvenes y veloces, amenaza con dejarlo fuera de la competición. Entre sus rivales destaca Jackson Storm, un corredor de última tecnología que pondrá a prueba sus habilidades. Decidido a demostrar que todavía tiene mucho que ofrecer, Rayo contará con la ayuda de Cruz Ramírez, una joven entrenadora que le enseñará nuevas formas de competir. En este camino, deberá enfrentarse a sus propios límites, recuperar la confianza y descubrir qué significa realmente ser un campeón. Una emocionante aventura sobre la superación, la amistad y la importancia de nunca rendirse, incluso cuando todo parece estar en contra."
     },
     {
       "id": "tmdb:354912",
