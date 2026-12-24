@@ -36,13 +36,6 @@
       "description": "Un psiquiatra se convierte en el nuevo Hechicero Supremo de la Tierra para luchar contra una malvada Hechicera del pasado."
     },
     {
-      "id": "tmdb:79989",
-      "type": "movie",
-      "name": "El increíble Hulk: Casado",
-      "poster": "http://127.0.0.1:8888/t/p/w500/3apbGlabEmgR1jEgJgqg7FUMqCz.jpg",
-      "description": "Bruce Banner se casa en Hawái con una científica estadounidense que le ayudará a buscar una solución a su problema. El protagonista busca en Hawái a una reputada neuróloga con experiencia en la hipnoterapia para que le ayude a evitar sus metamorfosis, ella también se trata a sí misma para un mortal problema fisiológico de regeneración celular. Ambos se ayudan mutuamente con sus respectivas dolencias hasta que la camaradería acabe en amor y éste en matrimonio. Al final, ella muere por su enfermedad."
-    },
-    {
       "id": "tmdb:197467",
       "type": "movie",
       "name": "Capitán América",
@@ -62,6 +55,13 @@
       "name": "Capitán América II. Muerte demasiado pronto",
       "poster": "http://127.0.0.1:8888/t/p/w500/mu3YGtmU2HwoB9ZS0RNPRU2BF78.jpg",
       "description": "La lucha contra el crimen, el Capitán América corrige más errores al luchar contra un terrorista fanático que usa su droga mortal que causa un envejecimiento acelerado para financiar su revolución mundial."
+    },
+    {
+      "id": "tmdb:79989",
+      "type": "movie",
+      "name": "El increíble Hulk: Casado",
+      "poster": "http://127.0.0.1:8888/t/p/w500/3apbGlabEmgR1jEgJgqg7FUMqCz.jpg",
+      "description": "Bruce Banner se casa en Hawái con una científica estadounidense que le ayudará a buscar una solución a su problema. El protagonista busca en Hawái a una reputada neuróloga con experiencia en la hipnoterapia para que le ayude a evitar sus metamorfosis, ella también se trata a sí misma para un mortal problema fisiológico de regeneración celular. Ambos se ayudan mutuamente con sus respectivas dolencias hasta que la camaradería acabe en amor y éste en matrimonio. Al final, ella muere por su enfermedad."
     },
     {
       "id": "tmdb:10658",
@@ -417,7 +417,7 @@
       "id": "tmdb:99861",
       "type": "movie",
       "name": "Vengadores: La era de Ultrón",
-      "poster": "http://127.0.0.1:8888/t/p/w500/iACbguEDVmDGvg0X4V6bFNzqmNN.jpg",
+      "poster": "http://127.0.0.1:8888/t/p/w500/71wSx6MQm8EbMNDi3vVaD8nD9SL.jpg",
       "description": "Cuando Tony Stark intenta reactivar un programa destinado a proteger la paz mundial, un inesperado fallo da vida a Ultrón, una inteligencia artificial que considera a la humanidad una amenaza para el planeta. Ante el peligro de una destrucción global, Iron Man, Capitán América, Thor, Hulk, la Viuda Negra y Ojo de Halcón deberán unir sus fuerzas para detener sus planes. Sin embargo, las diferencias entre los héroes y la aparición de inesperadas alianzas pondrán a prueba la unión del equipo. Los Vengadores tendrán que enfrentarse a uno de sus mayores desafíos en una batalla decisiva por el futuro de la humanidad."
     },
     {
